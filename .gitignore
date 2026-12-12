@@ -1,0 +1,5 @@
+/Gnomes-v81-*.zip
+/Gnomes-v81-*/
+/bin/
+/obj/
+/dist/
